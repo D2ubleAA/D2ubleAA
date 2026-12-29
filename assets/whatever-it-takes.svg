@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="232" viewBox="0 0 1120 232" role="img" aria-labelledby="headline">
+  <title id="headline">My stack? Whatever it takes.</title>
+  <defs>
+    <clipPath id="frame">
+      <rect width="1120" height="232" rx="18"/>
+    </clipPath>
+    <pattern id="lines" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(39)">
+      <path d="M1 0V8" stroke="#ff632e" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="232" fill="#121419"/>
+    <path d="M894 0H1120V232H722Z" fill="#211c1c"/>
+    <path d="M961 -8H1070L845 240H750Z" fill="url(#lines)" opacity=".55"/>
+    <path d="M986 -18H1140L905 237H773Z" fill="#ff501b"/>
+    <path d="M1120 27V232H933Z" fill="#ff501b"/>
+    <path d="M1100 -12L904 197L1009 107L869 238H913L1138 -12Z" fill="#121419"/>
+    <path d="M1036 -5L767 193L938 52L883 84L1015 -5Z" fill="#73e4e6"/>
+    <path d="M1162 47L901 243L1055 111L1011 135L1162 20Z" fill="#73e4e6"/>
+    <path d="M786 238L850 178L811 220L924 139L811 238ZM1118 135L1053 232H1007Z" fill="#121419"/>
+    <g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+      <text x="49" y="79" font-weight="700" font-size="54" letter-spacing="-2" fill="#ff6a30">My stack?</text>
+      <text x="41" y="180" textLength="695" lengthAdjust="spacingAndGlyphs" font-weight="900" font-size="94" font-style="italic" letter-spacing="-4" fill="#fff1d9">Whatever it takes.</text>
+    </g>
+  </g>
+</svg>
