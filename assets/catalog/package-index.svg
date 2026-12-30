@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="76" viewBox="0 0 392 76" role="img" aria-labelledby="name">
+  <title id="name">Package index</title>
+  <rect width="392" height="76" rx="11" fill="#ff723e"/>
+  <g fill="#14171d">
+    <path d="M316 0h38l-36 76h-38z" opacity=".045"/>
+    <path d="M349 0h17l-36 76h-17z" opacity=".10"/>
+    <path d="M370 0h4l-36 76h-4z" opacity=".28"/>
+    <path d="M379 0h2l-36 76h-2z" opacity=".45"/>
+  </g>
+  <g stroke="#14171d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g transform="translate(14 18)"><path d="M5 8h3m8 0h19M5 20h3m8 0h19M5 32h3m8 0h19"/></g>
+    <path d="M353 46l16-16m-14 0h14v14"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-weight="700" fill="#14171d"><text x="68" y="45" font-size="20">Package index</text></g>
+</svg>

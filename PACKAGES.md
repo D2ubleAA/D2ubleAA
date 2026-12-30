@@ -1,0 +1,39 @@
+# Package index
+
+[Back to my profile](https://github.com/D2ubleAA#tools-worth-sharing) · [All packages on npm](https://www.npmjs.com/~alexgf)
+
+Catalog version **2026.12.30** lists the npm releases and test results available on 2026-12-30.
+
+## Downloads
+
+npm reports downloads from 2026-11-30 through 2026-12-29. The total on my profile counts packages with published figures. A plus sign means npm hasn’t reported data for every package yet.
+
+| Package | Version | Monthly downloads | License |
+| --- | --- | ---: | --- |
+| [chat-markdown-splitter](https://github.com/D2ubleAA/chat-markdown-splitter) | [0.2.0](https://www.npmjs.com/package/chat-markdown-splitter/v/0.2.0) | Unavailable | [ISC](https://github.com/D2ubleAA/chat-markdown-splitter/blob/main/LICENSE) |
+| [json-field-stream](https://github.com/D2ubleAA/json-field-stream) | [0.1.0](https://www.npmjs.com/package/json-field-stream/v/0.1.0) | Unavailable | [ISC](https://github.com/D2ubleAA/json-field-stream/blob/main/LICENSE) |
+| [playwright-worktree](https://github.com/D2ubleAA/playwright-worktree) | [0.4.0](https://www.npmjs.com/package/playwright-worktree/v/0.4.0) | [548](https://api.npmjs.org/downloads/point/2026-11-30:2026-12-29/playwright-worktree) | [ISC](https://github.com/D2ubleAA/playwright-worktree/blob/main/LICENSE) |
+| [pw-between](https://github.com/D2ubleAA/pw-between) | [0.4.0](https://www.npmjs.com/package/pw-between/v/0.4.0) | [710](https://api.npmjs.org/downloads/point/2026-11-30:2026-12-29/pw-between) | [ISC](https://github.com/D2ubleAA/pw-between/blob/main/LICENSE) |
+| [swagger-to-angular](https://github.com/D2ubleAA/swagger-to-angular) | [1.4.0](https://www.npmjs.com/package/swagger-to-angular/v/1.4.0) | [848](https://api.npmjs.org/downloads/point/2026-11-30:2026-12-29/swagger-to-angular) | [ISC](https://github.com/D2ubleAA/swagger-to-angular/blob/main/LICENSE) |
+| [swagger-to-vue](https://github.com/D2ubleAA/swagger-to-vue) | [1.3.0](https://www.npmjs.com/package/swagger-to-vue/v/1.3.0) | [625](https://api.npmjs.org/downloads/point/2026-11-30:2026-12-29/swagger-to-vue) | [ISC](https://github.com/D2ubleAA/swagger-to-vue/blob/main/LICENSE) |
+| [decimal-from-locale](https://github.com/D2ubleAA/decimal-from-locale) | [0.2.0](https://www.npmjs.com/package/decimal-from-locale/v/0.2.0) | [880](https://api.npmjs.org/downloads/point/2026-11-30:2026-12-29/decimal-from-locale) | [ISC](https://github.com/D2ubleAA/decimal-from-locale/blob/main/LICENSE) |
+
+## Tests
+
+Each result links to the latest completed test run on the package’s default branch when this catalog was generated.
+
+| Package | Branch | Test run |
+| --- | --- | --- |
+| [chat-markdown-splitter](https://github.com/D2ubleAA/chat-markdown-splitter/actions) | main | [success](https://github.com/D2ubleAA/chat-markdown-splitter/actions/runs/52819167388) |
+| [json-field-stream](https://github.com/D2ubleAA/json-field-stream/actions) | main | [success](https://github.com/D2ubleAA/json-field-stream/actions/runs/52842532477) |
+| [playwright-worktree](https://github.com/D2ubleAA/playwright-worktree/actions) | main | [success](https://github.com/D2ubleAA/playwright-worktree/actions/runs/52818101172) |
+| [pw-between](https://github.com/D2ubleAA/pw-between/actions) | main | [success](https://github.com/D2ubleAA/pw-between/actions/runs/52779615838) |
+| [swagger-to-angular](https://github.com/D2ubleAA/swagger-to-angular/actions) | main | [success](https://github.com/D2ubleAA/swagger-to-angular/actions/runs/52779623144) |
+| [swagger-to-vue](https://github.com/D2ubleAA/swagger-to-vue/actions) | main | [success](https://github.com/D2ubleAA/swagger-to-vue/actions/runs/52779629217) |
+| [decimal-from-locale](https://github.com/D2ubleAA/decimal-from-locale/actions) | main | [success](https://github.com/D2ubleAA/decimal-from-locale/actions/runs/52603281052) |
+
+## Refresh the catalog
+
+Run `node scripts/refresh-catalog.mjs` with Node.js 22 or newer in a checkout of [the profile repository](https://github.com/D2ubleAA/D2ubleAA). Review the diff before committing it.
+
+The script checks my public repositories for a root `package.json`, skips forks and games, and matches each package to its repository on npm. New entries use their npm description and a default icon. You can customize the wording, icon, demo or test workflow in [cards.mjs](./scripts/cards.mjs).

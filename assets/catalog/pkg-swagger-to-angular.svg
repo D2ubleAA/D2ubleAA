@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="76" viewBox="0 0 392 76" role="img" aria-labelledby="name">
+  <title id="name">swagger-to-angular</title>
+  <rect width="392" height="76" rx="11" fill="#121419"/>
+  <g fill="#ff7899">
+    <path d="M316 0h38l-36 76h-38z" opacity=".045"/>
+    <path d="M349 0h17l-36 76h-17z" opacity=".10"/>
+    <path d="M370 0h4l-36 76h-4z" opacity=".28"/>
+    <path d="M379 0h2l-36 76h-2z" opacity=".45"/>
+  </g>
+  <g stroke="#ff7899" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g transform="translate(14 18)"><path d="M3 20 9 14M3 20l6 6m28-6-6-6m6 6-6 6M12 32 20 8l8 24m-13-8h10"/></g>
+    <path d="M353 46l16-16m-14 0h14v14"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-weight="700" fill="#fff6e9"><text x="68" y="45" font-size="20">swagger-to-angular</text></g>
+</svg>
