@@ -1,65 +1,15 @@
-// Run from the profile checkout with Node 22 or newer. This only writes local files.
+// Run with Node.js 24 or newer. This command only updates local files.
 import { readFile, mkdir, writeFile } from 'node:fs/promises'
-import { cards, indexCard, header, badge, escapeText } from './cards.mjs'
+import { indexCard, header, badge, escapeText } from './cards.mjs'
+import { libraries, owner } from './sources.mjs'
 
-const root = new URL('../', import.meta.url)
-const owner = 'D2ubleAA'
 const gh = 'https://github.com/' + owner
 const home = gh + '/' + owner
 const index = home + '/blob/main/PACKAGES.md'
-const api = 'https://api.github.com'
-const nonLibraries = new Set([owner, 'stroop-game', 'canvas-puzzle'])
-const today = new Date().toISOString().slice(0, 10)
-const version = today.replaceAll('-', '.')
-
-async function json(url, optional = false) {
-  const response = await fetch(url, { signal: AbortSignal.timeout(20000) })
-  if (optional && response.status === 404) return null
-  if (!response.ok) throw new Error(`${response.status} for ${url}`)
-  return response.json()
-}
-
-async function libraries() {
-  const items = []
-  for (let page = 1; ; page++) {
-    const repos = await json(`${api}/users/${owner}/repos?type=owner&per_page=100&page=${page}`)
-    for (const repo of repos) {
-      const { name, default_branch: branch } = repo
-      if (repo.owner.login !== owner || repo.private || repo.fork || nonLibraries.has(name)) continue
-      if (!/^[\w.-]+$/.test(name)) continue
-      const manifest = await json(`https://raw.githubusercontent.com/${owner}/${name}/${encodeURIComponent(branch)}/package.json`, true)
-      if (!manifest || manifest.private || !/^(?:@[\w.-]+\/)?[\w.-]+$/.test(manifest.name ?? '')) continue
-      const slug = encodeURIComponent(manifest.name)
-      const release = await json(`https://registry.npmjs.org/${slug}/latest`, true)
-      const source = release?.repository?.url?.replace(/^git\+/, '').replace(/\.git\/?$/, '').replace(/\/$/, '')
-      // Avoid linking an unrelated npm package that happens to have the same name.
-      if (source?.toLowerCase() !== repo.html_url.toLowerCase()) continue
-      const card = Object.hasOwn(cards, name) ? cards[name] : {}
-      const workflow = card.workflow ?? 'test.yml'
-      const [stats, ci] = await Promise.all([
-        json(`https://api.npmjs.org/downloads/point/last-month/${slug}`, true),
-        json(`${api}/repos/${owner}/${name}/actions/workflows/${workflow}/runs?branch=${encodeURIComponent(branch)}&status=completed&per_page=1`, true)
-      ])
-      const run = ci?.workflow_runs[0]
-      const summary = (card.summary ?? release.description ?? repo.description ?? manifest.name).replace(/\s+/g, ' ').trim()
-      items.push({
-        ...card, summary, title: manifest.name, name, branch, url: repo.html_url,
-        npm: 'https://www.npmjs.com/package/' + manifest.name,
-        version: release.version, license: release.license, stats, run
-      })
-    }
-    if (repos.length < 100) break
-  }
-  for (const name of Object.keys(cards)) {
-    if (!items.some(item => item.name === name)) throw new Error(`Check the public package for ${name} before refreshing.`)
-  }
-  const order = Object.keys(cards)
-  return items.sort((a, b) => order.indexOf(a.name) - order.indexOf(b.name) || a.name.localeCompare(b.name))
-}
 
 const link = (url, label) => `<a href="${escapeText(url)}">${label}</a>`
 const statsCard = { ...indexCard, name: 'package-index', url: index }
-const imageFile = item => (item === statsCard ? 'package-index' : 'pkg-' + item.name) + '.svg'
+const imageFile = item => (item === statsCard ? 'package-index' : 'pkg-' + item.title.replace('/', '~')) + '.svg'
 
 function tile(item) {
   const image = `<img src="./assets/catalog/${imageFile(item)}" width="392" alt="${escapeText(item.title)}">`
@@ -79,10 +29,11 @@ function gallery(items) {
   for (let i = 0; i < items.length; i += 2) {
     rows.push(`  <tr>\n${tile(items[i])}\n${tile(items[i+1] ?? statsCard)}\n  </tr>`)
   }
-  return `<table>\n${rows.join('\n')}\n</table>`
+  const footer = items.length % 2 ? '' : `\n\n[Package activity](${index}) · [npm profile](https://www.npmjs.com/~alexgf)`
+  return `<table>\n${rows.join('\n')}\n</table>${footer}`
 }
 
-function snapshot(items) {
+function snapshot(items, version) {
   const available = items.filter(item => Number.isInteger(item.stats?.downloads))
   const downloads = available.reduce((sum, item) => sum + item.stats.downloads, 0)
   const passed = items.filter(item => item.run?.conclusion === 'success').length
@@ -99,21 +50,23 @@ function snapshot(items) {
   ]
 }
 
-function activity(items) {
+function activity(items, date) {
   const period = items.find(item => item.stats)?.stats
   const rows = items.map(p => {
     const amount = p.stats ? `[${p.stats.downloads.toLocaleString('en-US')}](https://api.npmjs.org/downloads/point/${p.stats.start}:${p.stats.end}/${encodeURIComponent(p.title)})` : 'Unavailable'
-    return `| [${p.title}](${p.url}) | [${p.version}](${p.npm}/v/${p.version}) | ${amount} | [${p.license ?? 'Unavailable'}](${p.url}/blob/${p.branch}/LICENSE) |`
+    const license = p.license ? `[${p.license}](${p.url}/blob/${encodeURIComponent(p.branch)}/LICENSE)` : 'Unavailable'
+    return `| [${p.title}](${p.url}) | [${p.version}](${p.npm}/v/${p.version}) | ${amount} | ${license} |`
   })
   const results = items.map(p => {
-    const result = p.run ? `[${p.run.conclusion ?? p.run.status}](${p.run.html_url})` : 'Unavailable'
-    return `| [${p.title}](${p.url}/actions) | ${p.branch} | ${result} |`
+    const result = p.run?.conclusion ? `[${p.run.conclusion}](${p.run.url})` : 'Unavailable'
+    const branch = escapeText(p.branch).replaceAll('|', '&#124;')
+    return `| [${p.title}](${p.url}/actions) | ${branch} | ${result} |`
   })
   return `# Package index
 
 [Back to my profile](${gh}#tools-worth-sharing) · [All packages on npm](https://www.npmjs.com/~alexgf)
 
-Catalog version **${version}** lists the npm releases and test results available on ${today}.
+Last updated **${date}**.
 
 ## Downloads
 
@@ -133,9 +86,11 @@ ${results.join('\n')}
 
 ## Refresh the catalog
 
-Run \`node scripts/refresh-catalog.mjs\` with Node.js 22 or newer in a checkout of [the profile repository](${home}). Review the diff before committing it.
+[GitHub Actions](${home}/actions/workflows/refresh-catalog.yml) checks npm and GitHub every hour. It only commits changes. Use **Run workflow** to check sooner.
 
-The script checks my public repositories for a root \`package.json\`, skips forks and games, and matches each package to its repository on npm. New entries use their npm description and a default icon. You can customize the wording, icon, demo or test workflow in [cards.mjs](./scripts/cards.mjs).
+New packages appear once npm lists me as a maintainer and the release links to one of my public GitHub repositories. Forks and games stay out of the catalog. Each new card starts with the npm description and a default icon.
+
+To preview changes locally, run \`node scripts/refresh-catalog.mjs\` with Node.js 24 or newer. Edit [cards.mjs](./scripts/cards.mjs) to customize a summary, icon, demo or test workflow.
 `
 }
 
@@ -148,23 +103,35 @@ function updateBlock(text, name, replacement) {
   return text.slice(0, text.indexOf(start) + start.length) + '\n' + replacement + '\n' + text.slice(text.indexOf(end))
 }
 
-const items = await libraries()
-const badges = snapshot(items)
-const badgeRow = badges.map(([label, value, , url]) =>
-  `[![${label}: ${value}](./assets/catalog/${label}.svg)](${url})`
-).join(' ')
-const readme = new URL('README.md', root)
-let profile = await readFile(readme, 'utf8')
-profile = updateBlock(profile, 'package-stats', badgeRow)
-profile = updateBlock(profile, 'featured-tools', gallery(items))
-const assets = new URL('assets/catalog/', root)
-await mkdir(assets, {recursive: true})
-for (const item of [...items, statsCard]) {
-  await writeFile(new URL(imageFile(item), assets), header(item))
+export async function refresh(root, options = {}) {
+  const readme = new URL('README.md', root)
+  const packageIndex = new URL('PACKAGES.md', root)
+  const [original, previousIndex] = await Promise.all([readFile(readme, 'utf8'), readFile(packageIndex, 'utf8')])
+  const previousGallery = original.split('<!-- featured-tools:start -->')[1]?.split('<!-- featured-tools:end -->')[0] ?? ''
+  const previous = Array.from(previousGallery.matchAll(/href="https:\/\/www\.npmjs\.com\/package\/([^"]+)">npm<\/a>/g), m => m[1])
+  const items = await libraries(previous, options)
+  const today = (options.now ?? new Date()).toISOString().slice(0, 10)
+  const last = previousIndex.match(/^Last updated \*\*(\d{4}-\d{2}-\d{2})\*\*\./m)?.[1]
+  const date = last && activity(items, last) === previousIndex ? last : today
+  const badges = snapshot(items, date.replaceAll('-', '.'))
+  const badgeRow = badges.map(([label, value, , url]) =>
+    `[![${label}: ${value}](./assets/catalog/${label}.svg)](${url})`
+  ).join(' ')
+  const profile = updateBlock(updateBlock(original, 'package-stats', badgeRow), 'featured-tools', gallery(items))
+  const assets = new URL('assets/catalog/', root)
+  await mkdir(assets, {recursive: true})
+  for (const item of [...items, statsCard]) {
+    await writeFile(new URL(imageFile(item), assets), header(item))
+  }
+  for (const [label, value, color] of badges) {
+    await writeFile(new URL(label + '.svg', assets), badge(label, value, color))
+  }
+  await writeFile(packageIndex, activity(items, date))
+  await writeFile(readme, profile)
+  return items.length
 }
-for (const [label, value, color] of badges) {
-  await writeFile(new URL(label + '.svg', assets), badge(label, value, color))
+
+if (import.meta.main) {
+  const count = await refresh(new URL('../', import.meta.url))
+  console.log(`Checked ${count} npm packages.`)
 }
-await writeFile(new URL('PACKAGES.md', root), activity(items))
-await writeFile(readme, profile)
-console.log(`Updated ${items.length} packages. Review README.md, PACKAGES.md and assets/catalog/.`)

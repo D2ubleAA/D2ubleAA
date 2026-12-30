@@ -1,0 +1,51 @@
+name: Refresh npm catalog
+
+on:
+  schedule:
+    - cron: '21 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/refresh-catalog.yml
+      - scripts/**
+      - test/**
+
+permissions:
+  contents: write
+
+concurrency:
+  group: npm-catalog
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'D2ubleAA/D2ubleAA' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Test catalog generation
+        run: node --test test/*.test.mjs
+      - name: Read public npm and GitHub data
+        run: node scripts/refresh-catalog.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publish changes to the profile
+        run: |
+          git add -- README.md PACKAGES.md assets/catalog/*.svg
+          if git diff --cached --quiet; then
+            echo "The catalog is up to date."
+            exit 0
+          fi
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update npm packages and test results"
+          git push origin HEAD:refs/heads/main
