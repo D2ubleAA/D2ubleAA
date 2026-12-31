@@ -10,27 +10,35 @@ I start with what’s at hand. If the job calls for a tool I’ve never touched,
 
 ## Play in your browser
 
+**Three games. Five minutes. You in?** Pick a cover to try my challenge. Choose **Play** to start or resume your campaign.
+
 <table>
   <tr>
     <td width="280" align="center" valign="top">
-      <a href="https://d2ubleaa.github.io/pearlbound/"><img src="./assets/arcade/pearlbound.svg" width="270" alt="Play Pearlbound"></a>
-      <p>One breath. Fourteen moves.<br>Can you surface with <strong>16 points</strong>?</p>
+      <a href="https://d2ubleaa.github.io/pearlbound/#level=1"><img src="./assets/arcade/pearlbound.svg" width="270" alt="Play the Pearlbound challenge"></a>
+      <p>One breath. Fourteen moves.<br>Can you bring <strong>16 points</strong> back to the boat without a hint?</p>
       <strong><a href="https://d2ubleaa.github.io/pearlbound/">Play</a> · <a href="https://github.com/D2ubleAA/pearlbound/blob/main/GUIDE.md">Guide</a> · <a href="https://github.com/D2ubleAA/pearlbound">Code</a></strong>
     </td>
     <td width="280" align="center" valign="top">
-      <a href="https://d2ubleaa.github.io/echo-heist/"><img src="./assets/arcade/echo-heist.svg" width="270" alt="Play Echo Heist"></a>
-      <p>Pull off a two-person heist.<br>Your partner is <strong>you, five beats ago</strong>.</p>
+      <a href="https://d2ubleaa.github.io/echo-heist/#level=1"><img src="./assets/arcade/echo-heist.svg" width="270" alt="Play the Echo Heist challenge"></a>
+      <p>Your partner is you, five beats ago.<br>Can you crack the vault with <strong>both coins</strong> in one take?</p>
       <strong><a href="https://d2ubleaa.github.io/echo-heist/">Play</a> · <a href="https://github.com/D2ubleAA/echo-heist/blob/main/GUIDE.md">Guide</a> · <a href="https://github.com/D2ubleAA/echo-heist">Code</a></strong>
     </td>
     <td width="280" align="center" valign="top">
-      <a href="https://d2ubleaa.github.io/orbit-relay/"><img src="./assets/arcade/orbit-relay.svg" width="270" alt="Play Orbit Relay"></a>
-      <p>One tap per jump.<br>Play it safe or <strong>risk it for three</strong>?</p>
+      <a href="https://d2ubleaa.github.io/orbit-relay/#level=1"><img src="./assets/arcade/orbit-relay.svg" width="270" alt="Play the Orbit Relay challenge"></a>
+      <p>Five points light the first relay.<br>I dare you to score <strong>8 in two jumps</strong>.</p>
       <strong><a href="https://d2ubleaa.github.io/orbit-relay/">Play</a> · <a href="https://github.com/D2ubleAA/orbit-relay/blob/main/GUIDE.md">Guide</a> · <a href="https://github.com/D2ubleAA/orbit-relay">Code</a></strong>
     </td>
   </tr>
 </table>
 
 Each game has **30 levels**, a daily challenge and eight skins. Play by touch, mouse or keyboard. Your browser saves your progress.
+
+**Bonus challenge** — Close the tab without saying “one more try.” 😏
+
+If I’ve saved you an afternoon or stolen five minutes you’d happily lose again, you can buy me a coffee. ☕
+
+[![Sponsor Alex on GitHub](./assets/sponsor.svg)](https://github.com/sponsors/D2ubleAA)
 
 ## Tools worth sharing
 
