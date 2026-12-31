@@ -86,7 +86,7 @@ ${results.join('\n')}
 
 ## Refresh the catalog
 
-[GitHub Actions](${home}/actions/workflows/refresh-catalog.yml) checks npm and GitHub every hour. It only commits changes. Use **Run workflow** to check sooner.
+[GitHub Actions](${home}/actions/workflows/refresh-catalog.yml) is scheduled to check npm and GitHub every 12 hours at 07:21 and 19:21 UTC. It only commits changes. Use **Run workflow** to check sooner.
 
 New packages appear once npm lists me as a maintainer and the release links to one of my public GitHub repositories. Forks and games stay out of the catalog. Each new card starts with the npm description and a default icon.
 
