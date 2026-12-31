@@ -8,6 +8,30 @@ I’m **Alex**. I take ideas from the first sketch to production. I design the s
 
 I start with what’s at hand. If the job calls for a tool I’ve never touched, I learn it. **If the right tool doesn’t exist, I build it.**
 
+## Play in your browser
+
+<table>
+  <tr>
+    <td width="280" align="center" valign="top">
+      <a href="https://d2ubleaa.github.io/pearlbound/"><img src="./assets/arcade/pearlbound.svg" width="270" alt="Play Pearlbound"></a>
+      <p>One breath. Fourteen moves.<br>Can you surface with <strong>16 points</strong>?</p>
+      <strong><a href="https://d2ubleaa.github.io/pearlbound/">Play</a> · <a href="https://github.com/D2ubleAA/pearlbound/blob/main/GUIDE.md">Guide</a> · <a href="https://github.com/D2ubleAA/pearlbound">Code</a></strong>
+    </td>
+    <td width="280" align="center" valign="top">
+      <a href="https://d2ubleaa.github.io/echo-heist/"><img src="./assets/arcade/echo-heist.svg" width="270" alt="Play Echo Heist"></a>
+      <p>Pull off a two-person heist.<br>Your partner is <strong>you, five beats ago</strong>.</p>
+      <strong><a href="https://d2ubleaa.github.io/echo-heist/">Play</a> · <a href="https://github.com/D2ubleAA/echo-heist/blob/main/GUIDE.md">Guide</a> · <a href="https://github.com/D2ubleAA/echo-heist">Code</a></strong>
+    </td>
+    <td width="280" align="center" valign="top">
+      <a href="https://d2ubleaa.github.io/orbit-relay/"><img src="./assets/arcade/orbit-relay.svg" width="270" alt="Play Orbit Relay"></a>
+      <p>One tap per jump.<br>Play it safe or <strong>risk it for three</strong>?</p>
+      <strong><a href="https://d2ubleaa.github.io/orbit-relay/">Play</a> · <a href="https://github.com/D2ubleAA/orbit-relay/blob/main/GUIDE.md">Guide</a> · <a href="https://github.com/D2ubleAA/orbit-relay">Code</a></strong>
+    </td>
+  </tr>
+</table>
+
+Each game has **30 levels**, a daily challenge and eight skins. Play by touch, mouse or keyboard. Your browser saves your progress.
+
 ## Tools worth sharing
 
 If I build a tool once and reach for it twice, it belongs here.
@@ -65,7 +89,7 @@ If I build a tool once and reach for it twice, it belongs here.
 </table>
 <!-- featured-tools:end -->
 
-## Play in your browser
+## Two more quick games
 
 <table>
   <tr>
