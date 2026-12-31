@@ -1,7 +1,7 @@
 # ![My stack? Whatever it takes.](./assets/whatever-it-takes.svg)
 
 <!-- package-stats:start -->
-[![version: catalog 2026.12.30](./assets/catalog/version.svg)](https://github.com/D2ubleAA/D2ubleAA/commits/main/README.md) [![downloads: 3,611+ / month](./assets/catalog/downloads.svg)](https://github.com/D2ubleAA/D2ubleAA/blob/main/PACKAGES.md#downloads) [![tests: 7/7 passing](./assets/catalog/tests.svg)](https://github.com/D2ubleAA/D2ubleAA/blob/main/PACKAGES.md#tests) [![license: ISC](./assets/catalog/license.svg)](https://github.com/D2ubleAA/D2ubleAA/blob/main/LICENSE)
+[![version: catalog 2026.12.31](./assets/catalog/version.svg)](https://github.com/D2ubleAA/D2ubleAA/commits/main/README.md) [![downloads: 6,137 / month](./assets/catalog/downloads.svg)](https://github.com/D2ubleAA/D2ubleAA/blob/main/PACKAGES.md#downloads) [![tests: 7/7 passing](./assets/catalog/tests.svg)](https://github.com/D2ubleAA/D2ubleAA/blob/main/PACKAGES.md#tests) [![license: ISC](./assets/catalog/license.svg)](https://github.com/D2ubleAA/D2ubleAA/blob/main/LICENSE)
 <!-- package-stats:end -->
 
 I’m **Alex**. I take ideas from the first sketch to production. I design the system, write the code, and run the infrastructure.
