@@ -2,7 +2,7 @@
 
 [Back to my profile](https://github.com/D2ubleAA#tools-worth-sharing) · [All packages on npm](https://www.npmjs.com/~alexgf)
 
-Last updated **2026-12-31**.
+Last updated **2027-01-01**.
 
 ## Downloads
 
@@ -10,6 +10,7 @@ npm reports downloads from 2026-12-01 through 2026-12-30. The total on my profil
 
 | Package | Version | Monthly downloads | License |
 | --- | --- | ---: | --- |
+| [fit-filename](https://github.com/D2ubleAA/fit-filename) | [0.1.0](https://www.npmjs.com/package/fit-filename/v/0.1.0) | Unavailable | [ISC](https://github.com/D2ubleAA/fit-filename/blob/main/LICENSE) |
 | [chat-markdown-splitter](https://github.com/D2ubleAA/chat-markdown-splitter) | [0.2.1](https://www.npmjs.com/package/chat-markdown-splitter/v/0.2.1) | [740](https://api.npmjs.org/downloads/point/2026-12-01:2026-12-30/chat-markdown-splitter) | [ISC](https://github.com/D2ubleAA/chat-markdown-splitter/blob/main/LICENSE) |
 | [json-field-stream](https://github.com/D2ubleAA/json-field-stream) | [0.1.3](https://www.npmjs.com/package/json-field-stream/v/0.1.3) | [653](https://api.npmjs.org/downloads/point/2026-12-01:2026-12-30/json-field-stream) | [ISC](https://github.com/D2ubleAA/json-field-stream/blob/main/LICENSE) |
 | [playwright-worktree](https://github.com/D2ubleAA/playwright-worktree) | [0.4.1](https://www.npmjs.com/package/playwright-worktree/v/0.4.1) | [917](https://api.npmjs.org/downloads/point/2026-12-01:2026-12-30/playwright-worktree) | [ISC](https://github.com/D2ubleAA/playwright-worktree/blob/main/LICENSE) |
@@ -24,6 +25,7 @@ Each result links to the latest completed test run on the package’s default br
 
 | Package | Branch | Test run |
 | --- | --- | --- |
+| [fit-filename](https://github.com/D2ubleAA/fit-filename/actions) | main | [success](https://github.com/D2ubleAA/fit-filename/actions/runs/52987029906) |
 | [chat-markdown-splitter](https://github.com/D2ubleAA/chat-markdown-splitter/actions) | main | [success](https://github.com/D2ubleAA/chat-markdown-splitter/actions/runs/52969276973) |
 | [json-field-stream](https://github.com/D2ubleAA/json-field-stream/actions) | main | [success](https://github.com/D2ubleAA/json-field-stream/actions/runs/52969291542) |
 | [playwright-worktree](https://github.com/D2ubleAA/playwright-worktree/actions) | main | [success](https://github.com/D2ubleAA/playwright-worktree/actions/runs/52969298770) |
