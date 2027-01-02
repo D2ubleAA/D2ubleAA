@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="174" height="20" viewBox="0 0 174 20" role="img">
-  <title>downloads: 8,176 / month</title>
+  <title>downloads: 8,393 / month</title>
   <clipPath id="frame"><rect width="174" height="20" rx="3"/></clipPath>
   <g clip-path="url(#frame)">
     <rect width="174" height="20" fill="#555"/>
     <rect x="74" width="100" height="20" fill="#0f766e"/>
   </g>
   <g fill="white" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" text-anchor="middle">
-    <text x="37" y="14">downloads</text><text x="124" y="14">8,176 / month</text>
+    <text x="37" y="14">downloads</text><text x="124" y="14">8,393 / month</text>
   </g>
 </svg>

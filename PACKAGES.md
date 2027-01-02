@@ -2,22 +2,22 @@
 
 [Back to my profile](https://github.com/D2ubleAA#tools-worth-sharing) · [All packages on npm](https://www.npmjs.com/~alexgf)
 
-Last updated **2027-01-01**.
+Last updated **2027-01-02**.
 
 ## Downloads
 
-npm reports downloads from 2026-12-02 through 2026-12-31. The total on my profile counts packages with published figures. A plus sign means npm hasn’t reported data for every package yet.
+npm reports downloads from 2026-12-03 through 2027-01-01. The total on my profile counts packages with published figures. A plus sign means npm hasn’t reported data for every package yet.
 
 | Package | Version | Monthly downloads | License |
 | --- | --- | ---: | --- |
-| [fit-filename](https://github.com/D2ubleAA/fit-filename) | [0.1.0](https://www.npmjs.com/package/fit-filename/v/0.1.0) | [326](https://api.npmjs.org/downloads/point/2026-12-02:2026-12-31/fit-filename) | [ISC](https://github.com/D2ubleAA/fit-filename/blob/main/LICENSE) |
-| [chat-markdown-splitter](https://github.com/D2ubleAA/chat-markdown-splitter) | [0.2.1](https://www.npmjs.com/package/chat-markdown-splitter/v/0.2.1) | [926](https://api.npmjs.org/downloads/point/2026-12-02:2026-12-31/chat-markdown-splitter) | [ISC](https://github.com/D2ubleAA/chat-markdown-splitter/blob/main/LICENSE) |
-| [json-field-stream](https://github.com/D2ubleAA/json-field-stream) | [0.1.3](https://www.npmjs.com/package/json-field-stream/v/0.1.3) | [955](https://api.npmjs.org/downloads/point/2026-12-02:2026-12-31/json-field-stream) | [ISC](https://github.com/D2ubleAA/json-field-stream/blob/main/LICENSE) |
-| [playwright-worktree](https://github.com/D2ubleAA/playwright-worktree) | [0.4.1](https://www.npmjs.com/package/playwright-worktree/v/0.4.1) | [1,169](https://api.npmjs.org/downloads/point/2026-12-02:2026-12-31/playwright-worktree) | [ISC](https://github.com/D2ubleAA/playwright-worktree/blob/main/LICENSE) |
-| [pw-between](https://github.com/D2ubleAA/pw-between) | [0.4.1](https://www.npmjs.com/package/pw-between/v/0.4.1) | [1,199](https://api.npmjs.org/downloads/point/2026-12-02:2026-12-31/pw-between) | [ISC](https://github.com/D2ubleAA/pw-between/blob/main/LICENSE) |
-| [swagger-to-angular](https://github.com/D2ubleAA/swagger-to-angular) | [1.4.1](https://www.npmjs.com/package/swagger-to-angular/v/1.4.1) | [1,359](https://api.npmjs.org/downloads/point/2026-12-02:2026-12-31/swagger-to-angular) | [ISC](https://github.com/D2ubleAA/swagger-to-angular/blob/main/LICENSE) |
-| [swagger-to-vue](https://github.com/D2ubleAA/swagger-to-vue) | [1.3.1](https://www.npmjs.com/package/swagger-to-vue/v/1.3.1) | [1,088](https://api.npmjs.org/downloads/point/2026-12-02:2026-12-31/swagger-to-vue) | [ISC](https://github.com/D2ubleAA/swagger-to-vue/blob/main/LICENSE) |
-| [decimal-from-locale](https://github.com/D2ubleAA/decimal-from-locale) | [0.2.1](https://www.npmjs.com/package/decimal-from-locale/v/0.2.1) | [1,154](https://api.npmjs.org/downloads/point/2026-12-02:2026-12-31/decimal-from-locale) | [ISC](https://github.com/D2ubleAA/decimal-from-locale/blob/main/LICENSE) |
+| [fit-filename](https://github.com/D2ubleAA/fit-filename) | [0.1.0](https://www.npmjs.com/package/fit-filename/v/0.1.0) | [345](https://api.npmjs.org/downloads/point/2026-12-03:2027-01-01/fit-filename) | [ISC](https://github.com/D2ubleAA/fit-filename/blob/main/LICENSE) |
+| [chat-markdown-splitter](https://github.com/D2ubleAA/chat-markdown-splitter) | [0.2.1](https://www.npmjs.com/package/chat-markdown-splitter/v/0.2.1) | [959](https://api.npmjs.org/downloads/point/2026-12-03:2027-01-01/chat-markdown-splitter) | [ISC](https://github.com/D2ubleAA/chat-markdown-splitter/blob/main/LICENSE) |
+| [json-field-stream](https://github.com/D2ubleAA/json-field-stream) | [0.1.3](https://www.npmjs.com/package/json-field-stream/v/0.1.3) | [976](https://api.npmjs.org/downloads/point/2026-12-03:2027-01-01/json-field-stream) | [ISC](https://github.com/D2ubleAA/json-field-stream/blob/main/LICENSE) |
+| [playwright-worktree](https://github.com/D2ubleAA/playwright-worktree) | [0.4.1](https://www.npmjs.com/package/playwright-worktree/v/0.4.1) | [1,200](https://api.npmjs.org/downloads/point/2026-12-03:2027-01-01/playwright-worktree) | [ISC](https://github.com/D2ubleAA/playwright-worktree/blob/main/LICENSE) |
+| [pw-between](https://github.com/D2ubleAA/pw-between) | [0.4.1](https://www.npmjs.com/package/pw-between/v/0.4.1) | [1,243](https://api.npmjs.org/downloads/point/2026-12-03:2027-01-01/pw-between) | [ISC](https://github.com/D2ubleAA/pw-between/blob/main/LICENSE) |
+| [swagger-to-angular](https://github.com/D2ubleAA/swagger-to-angular) | [1.4.1](https://www.npmjs.com/package/swagger-to-angular/v/1.4.1) | [1,360](https://api.npmjs.org/downloads/point/2026-12-03:2027-01-01/swagger-to-angular) | [ISC](https://github.com/D2ubleAA/swagger-to-angular/blob/main/LICENSE) |
+| [swagger-to-vue](https://github.com/D2ubleAA/swagger-to-vue) | [1.3.1](https://www.npmjs.com/package/swagger-to-vue/v/1.3.1) | [1,120](https://api.npmjs.org/downloads/point/2026-12-03:2027-01-01/swagger-to-vue) | [ISC](https://github.com/D2ubleAA/swagger-to-vue/blob/main/LICENSE) |
+| [decimal-from-locale](https://github.com/D2ubleAA/decimal-from-locale) | [0.2.1](https://www.npmjs.com/package/decimal-from-locale/v/0.2.1) | [1,190](https://api.npmjs.org/downloads/point/2026-12-03:2027-01-01/decimal-from-locale) | [ISC](https://github.com/D2ubleAA/decimal-from-locale/blob/main/LICENSE) |
 
 ## Tests
 
